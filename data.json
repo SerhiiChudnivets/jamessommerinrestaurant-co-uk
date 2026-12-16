@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"fjAf0fAi4TiFvvNjXKqsCvgivaj2PKqWJdsyYsL8WGU\" />\n<link rel=\"canonical\" href=\"https://www.jamessommerinrestaurant.co.uk/food/\">\n<link rel=\"alternate\" href=\"https://www.jamessommerinrestaurant.co.uk/food/\" hreflang=\"en-GB\">\n<link rel=\"alternate\" href=\"https://www.jamessommerinrestaurant.co.uk/food/\" hreflang=\"en\">\n<link rel=\"alternate\" href=\"https://www.jamessommerinrestaurant.co.uk/food/\" hreflang=\"x-default\">",
   "template": "review",
   "language_code": "en",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": true,
   "breadcrumbs": false,
@@ -173,8 +173,8 @@
   ],
   "FAQ": null,
   "url": "www.jamessommerinrestaurant.co.uk",
-  "_generated_at": "2026-12-16T13:58:54.111Z",
+  "_generated_at": "2026-12-16T14:06:17.164Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-16T13:58:54.902Z",
-  "_deploy_trigger": "ol7x8c"
+  "_last_deploy": "2026-12-16T14:06:18.777Z",
+  "_deploy_trigger": "8imy2d"
 }
